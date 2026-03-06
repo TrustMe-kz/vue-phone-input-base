@@ -598,16 +598,8 @@ watch(
                 class="base-phone-input__autofill-decoy"
                 :style="noAutocompleteDecoyStyle"
                 :data-autocomplete-decoy="true"
-                type="text"
-                autocomplete="username"
-                tabindex="-1"
-                aria-hidden="true" />
-            <input
-                class="base-phone-input__autofill-decoy"
-                :style="noAutocompleteDecoyStyle"
-                :data-autocomplete-decoy="true"
-                type="password"
-                autocomplete="current-password"
+                type="tel"
+                autocomplete="tel"
                 tabindex="-1"
                 aria-hidden="true" />
         </template>
